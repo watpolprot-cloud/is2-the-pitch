@@ -64,7 +64,7 @@ window.IS2_SITE = {
     { text: "เว็บแอปในคาบ (โหวต บทบาท Runway Mission Log)", link: "https://script.google.com/macros/s/AKfycby9Emg9HGEli_fzRICZ2437bpW13ij-Iep_-lOuiUInV76zyv9K1-DhwPVNrQ4e00OE/exec" },
   ],
 
-  // ---------- เส้นทาง 20 สัปดาห์ (วันที่ = วันจันทร์ที่มีคาบ IS2 ตามตารางเรียนภาค 2/2569 · วันงานเปิดบ้านรอประกาศ) ----------
+  // ---------- เส้นทาง 20 สัปดาห์ (วันที่ = วันจันทร์ที่มีคาบ IS2 ตามตารางเรียนภาค 2/2569 · วันงานพรตนิทรรศก์ พุธ 27 ม.ค. 70 · เลื่อนแผน 24 พ.ย. 69) ----------
   calendar: [
     { w: 1,  dates: "จ. 26 ต.ค. 69",       title: "ปฐมนิเทศ “IS2 THE PITCH”",                     slot: "" },
     { w: 2,  dates: "จ. 2 พ.ย. 69",         title: "MC1 Project Health Check",                     slot: "1" },
@@ -75,16 +75,16 @@ window.IS2_SITE = {
     { w: 7,  dates: "จ. 14 ธ.ค. 69 (เลื่อน · 7 ธ.ค. หยุด)",        title: "MC6 Numbers Talk",                             slot: "2" },
     { w: 8,  dates: "จ. 21 ธ.ค. 69 (เลื่อน)",       title: "Campaign 1 Mid-Pitch Runway",                  slot: "5", campaign: true },
     { w: 9,  dates: "จ. 28 ธ.ค. 69 (เลื่อน)",       title: "MC7 Report Doctor & Board Design",             slot: "6" },
-    { w: 10, dates: "ไม่มีคาบ · Sprint ที่บ้าน", title: "Build & Write Sprint (สัปดาห์สำรอง)",          slot: "" },
-    { w: 11, dates: "จ. 4 ม.ค. 70",         title: "MC8 Booth Experience & Judge Roulette",        slot: "6" },
-    { w: 12, dates: "จ. 11 ม.ค. 70",       title: "Campaign 2 Final Walk · งานเปิดบ้านวิชาการ (วันจริงรอประกาศ)", slot: "8, 9", campaign: true },
-    { w: 13, dates: "จ. 18 ม.ค. 70",       title: "MC9 After the Show",                           slot: "" },
-    { w: 14, dates: "จ. 25 ม.ค. 70",       title: "MC10 Final Report Lab 1",                      slot: "" },
-    { w: 15, dates: "จ. 1 ก.พ. 70",         title: "MC10 Final Report Lab 2",                      slot: "" },
-    { w: 16, dates: "จ. 8 ก.พ. 70",        title: "MC11 Digital Portfolio",                       slot: "7" },
-    { w: 17, dates: "จ. 15 ก.พ. 70",       title: "MC12 Share the Knowledge",                     slot: "7" },
-    { w: 18, dates: "จ. 22 ก.พ. 70",       title: "Campaign 3 Final Report",                      slot: "4", campaign: true },
-    { w: 19, dates: "จ. 1 มี.ค. 70",        title: "Season Finale",                                slot: "" },
+    { w: 10, dates: "จ. 4 ม.ค. 70 (ทำในคาบ)", title: "Build & Write Sprint",          slot: "" },
+    { w: 11, dates: "จ. 11 ม.ค. 70 (เลื่อน) · 18 และ 25 ม.ค.", title: "MC8 Booth Experience & Judge Roulette · 18 ม.ค. ซ้อมใหญ่ ส่งเล่ม v1 และบอร์ด · 25 ม.ค. เตรียมซุ้มนำเสนอร่วม 8 กลุ่ม", slot: "6" },
+    { w: 12, dates: "พ. 27 ม.ค. 70 (วันงาน)", title: "Campaign 2 Final Walk · งานพรตนิทรรศก์ (งานเปิดบ้านวิชาการ)", slot: "8, 9", campaign: true },
+    { w: 13, dates: "จ. 1 ก.พ. 70 (รวมกับสัปดาห์ 14)", title: "MC9 After the Show",                           slot: "" },
+    { w: 14, dates: "จ. 1 ก.พ. 70 (รวมกับสัปดาห์ 13)", title: "MC10 Final Report Lab 1",                      slot: "" },
+    { w: 15, dates: "จ. 8 ก.พ. 70",        title: "MC10 Final Report Lab 2",                      slot: "" },
+    { w: 16, dates: "จ. 15 ก.พ. 70 (รวมกับสัปดาห์ 17)", title: "MC11 Digital Portfolio",                       slot: "7" },
+    { w: 17, dates: "จ. 15 ก.พ. 70 (รวมกับสัปดาห์ 16)", title: "MC12 Share the Knowledge",                     slot: "7" },
+    { w: 18, dates: "จ. 1 มี.ค. 70 (รวมกับสัปดาห์ 19 · 22 ก.พ. หยุด)", title: "Campaign 3 Final Report",                      slot: "4", campaign: true },
+    { w: 19, dates: "จ. 1 มี.ค. 70 (รวมกับสัปดาห์ 18)", title: "Season Finale",                                slot: "" },
     { w: 20, dates: "จ. 8 มี.ค. 70",       title: "สรุปผลการเรียนรู้ · เก็บตกงานค้าง",              slot: "" },
   ],
 
