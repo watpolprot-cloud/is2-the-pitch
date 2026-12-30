@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>ซุ้มวิศวะ–สถาปัตย์ 3 มิติ · งานพรตนิทรรศ 2570</title>
+<link rel="icon" href="../../assets/crest.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bp:#0c2d4f;--bp2:#0a2440;--bp3:#123a63;--ln:rgba(173,216,255,.14);--ln2:rgba(173,216,255,.32);--ink:#e8f2fc;--mute:#a9c3de;--cyan:#7fd3ff;--orange:#F0943A;--body:'IBM Plex Sans Thai','Sarabun',sans-serif;--head:'Chakra Petch','IBM Plex Sans Thai',sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bp2);color:var(--ink);font:400 15.5px/1.6 var(--body)}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+[hidden]{display:none!important}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#c:active{cursor:grabbing}
+.box{background:rgba(10,36,64,.9);border:1px solid var(--ln2)}
+#tb{position:fixed;left:16px;top:16px;max-width:380px;padding:12px 16px 13px;border-left:4px solid var(--orange)}
+#tb a{color:var(--cyan);font-size:13.5px;text-decoration:none}#tb a:hover{text-decoration:underline}
+#tb h1{font:700 25px/1.2 var(--head);margin:4px 0 4px}
+#tb p{margin:0;color:var(--mute);font-size:13.5px;line-height:1.5}
+#bot{position:fixed;left:16px;bottom:16px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;max-width:calc(100vw - 32px)}
+.row1{display:flex;flex-wrap:wrap;gap:6px}
+.row1 button,.tg label,#pt{display:inline-flex;align-items:center;min-height:38px;padding:5px 14px;background:rgba(10,36,64,.9);border:1px solid var(--ln2);font-size:14.5px;cursor:pointer;white-space:nowrap}
+.row1 button:hover,.tg label:hover,#pt:hover{border-color:var(--orange)}
+.row1 button[aria-pressed=true]{background:var(--orange);border-color:var(--orange);color:#1b1206;font-weight:600}
+.tg{display:flex;flex-wrap:wrap;gap:6px}
+.tg input{appearance:none;width:15px;height:15px;margin:0 9px 0 0;border:1.5px solid var(--mute);flex:none}
+.tg input:checked{background:var(--orange);border-color:var(--orange)}
+#pt{position:fixed;right:16px;top:16px;z-index:6}
+body.open #pt{right:396px}
+#panel{position:fixed;right:0;top:0;bottom:0;width:380px;display:none;flex-direction:column;border-width:0 0 0 1px;z-index:5;background:rgba(10,36,64,.96)}
+body.open #panel{display:flex}
+.tabs{display:grid;grid-template-columns:repeat(4,auto);border-bottom:1px solid var(--ln2);flex:none}
+.tabs button{padding:14px 4px 12px;font-size:14.5px;color:var(--mute);border-bottom:3px solid transparent;white-space:nowrap}
+.tabs button[aria-selected=true]{color:var(--ink);font-weight:600;border-color:var(--orange)}
+#body{overflow:auto;padding:16px 18px 28px;flex:1;overscroll-behavior:contain}
+.st{display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:baseline;width:100%;text-align:left;padding:9px 8px;border-bottom:1px solid var(--ln)}
+.st b{font:700 15px var(--head);color:var(--orange)}
+.st span{line-height:1.45}
+.st:hover{background:var(--bp3)}.st[aria-pressed=true]{background:var(--bp3)}
+#card{border:1px solid var(--ln2);background:var(--bp);padding:14px 16px 16px;margin-bottom:16px}
+.ch b{font:700 14px var(--head);color:var(--orange);letter-spacing:1px}
+.ch h3{font:600 19px/1.35 var(--body);margin:2px 0 0}
+#card h4{margin:12px 0 2px;font-size:13.5px;font-weight:600;color:var(--cyan)}
+#card p{margin:0}#card ul{margin:0;padding-left:18px}#card li{margin:2px 0}
+.lead{margin:0 0 14px;color:var(--mute);font-size:14.5px}
+.pane section h3{font:600 17px/1.4 var(--body);margin:22px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--orange);display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.pane section:first-of-type h3{margin-top:0}
+.pane section h3 small{font-weight:400;font-size:13px;color:var(--mute)}
+.row{display:grid;grid-template-columns:1fr 122px;gap:12px;padding:9px 0;border-bottom:1px solid var(--ln)}
+.row b{font-weight:600}.row p{margin:1px 0 0;color:var(--mute);font-size:13.5px;line-height:1.5}
+.q{text-align:right;font-size:13.5px;line-height:1.45}.q span{display:block}.q span+span{color:var(--orange);font-weight:600}
+.row.s{grid-template-columns:52px 1fr}.row.s b{font:700 17px/1.35 var(--head);color:var(--orange)}.row.s p{color:var(--ink);font-size:15px}
+.row.s:first-child b{font:600 13.5px/1.4 var(--body)}
+.shot{display:block;margin-bottom:14px;color:var(--ink);text-decoration:none;border:1px solid var(--ln2)}
+.shot img{display:block;width:100%;height:auto;background:var(--bp)}.shot span{display:block;padding:6px 10px;font-size:14px}.shot:hover{border-color:var(--orange)}
+#marks{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.mk,.dim{position:absolute;left:0;top:0;will-change:transform;white-space:nowrap}
+.mk{pointer-events:auto;display:flex;align-items:stretch;background:rgba(255,255,255,.96);color:#0c2d4f;font-size:13px;line-height:1.3;box-shadow:0 2px 8px rgba(0,0,0,.28)}
+.mk b{font:700 13px/1.3 var(--head);padding:4px 7px;color:#fff;background:#143a5e}.mk span{padding:4px 9px;font-weight:600}
+.mk:hover{outline:2px solid var(--orange);z-index:3}.far .mk span,.far .mk{display:none}.far .mk:hover span{display:block}
+.z-G1 b,.z-G8 b{background:#b8610c}.z-G2 b{background:#2e7d4f}.z-G3 b,.z-G4 b{background:#7650a8}.z-G5 b,.z-G6 b{background:#1f78b4}
+.dim{background:#1b1206;color:#ffd9b0;font-size:12.5px;padding:1px 7px;border:1px solid var(--orange)}
+#hint{position:fixed;left:50%;bottom:124px;transform:translateX(-50%);padding:7px 16px;font-size:14px;transition:opacity .4s;pointer-events:none;white-space:nowrap}
+body.open #hint{left:calc(50% - 190px)}
+#hint .t{display:none}
+#hint.hide{opacity:0}
+#load{position:fixed;inset:0;background:var(--bp2);z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;transition:opacity .6s;text-align:center;padding:24px;background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:24px 24px}
+#load.hide{opacity:0;pointer-events:none}
+#load b{font:700 30px/1.25 var(--head)}#bar{width:260px;height:6px;background:var(--bp3)}#fill{height:100%;width:3%;background:var(--orange);transition:width .2s}
+@media(max-width:899px){
+ #tb{left:10px;right:10px;top:10px;max-width:none;padding:9px 12px 10px}#tb h1{font-size:19px;margin:1px 0}#tb p{font-size:12.5px}#tb .more{display:none}
+ #tb{padding-right:118px}#pt,body.open #pt{right:20px;top:22px;min-height:44px;padding:5px 12px;background:var(--orange);color:#1b1206;font-weight:600;border-color:var(--orange)}
+ #bot{left:10px;right:10px;bottom:10px;max-width:none}.row1,.tg{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}
+ .row1 button,.tg label{min-height:42px}.row1 button{padding:5px 12px}.tg{gap:4px;width:100%}.tg label{flex:1 0 auto;justify-content:center;padding:5px 5px;font-size:12.5px}.tg input{margin-right:4px;width:12px;height:12px}.dm .mk{display:none}.dim{font-size:11px;padding:0 4px}
+ body.open #bot{display:none}
+ #panel{left:0;right:0;top:auto;bottom:0;width:auto;height:56vh;border-width:1px 0 0}
+ .mk span,.far .mk{display:none}.mk b{padding:5px 8px}
+ #hint,body.open #hint{left:50%;bottom:110px;font-size:13px;padding:6px 12px}#hint .d{display:none}#hint .t{display:inline}body.open #hint{display:none}
+}
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="ภาพ 3 มิติของซุ้ม ลากเพื่อหมุน"></canvas>
+<div id="marks"></div>
+<header id="tb" class="box">
+<a href="../../index.html" id="home">กลับหน้าหลักรายวิชา</a>
+<h1>ซุ้มวิศวะ–สถาปัตย์ แบบ A</h1>
+<p>งานพรตนิทรรศ พุธ 27 ม.ค. 2570 · <span style="white-space:nowrap">ภาพร่าง</span> <span class="more"><br>ขนาดเต็นท์ 8 × 4 เมตร โต๊ะ และจุดไฟเป็นค่าสมมติ ต้องวัดจริงก่อนสั่งทำ</span></p>
+</header>
+<div id="hint" class="box">ลากเพื่อหมุน · <span class="d">เลื่อนล้อ</span><span class="t">ถ่างนิ้ว</span>เพื่อซูม · กดป้ายเพื่อดูแต่ละจุด</div>
+<div id="bot">
+<div class="row1" id="views" role="group" aria-label="มุมมอง"></div>
+<div class="tg" role="group" aria-label="แสดงหรือซ่อน">
+<label><input type="checkbox" id="t-roof" checked>หลังคา</label><label><input type="checkbox" id="t-deco" checked>ของตกแต่ง</label><label><input type="checkbox" id="t-people" checked>คน</label><label><input type="checkbox" id="t-labels" checked>ป้ายชื่อ</label><label><input type="checkbox" id="t-dims">ขนาด</label>
+</div>
+</div>
+<button id="pt" type="button" aria-expanded="false">ข้อมูลซุ้ม</button>
+<aside id="panel" class="box" aria-label="ข้อมูลซุ้ม">
+<div class="tabs" role="tablist"><button data-t="spots" role="tab">จุดในซุ้ม</button><button data-t="bom" role="tab">รายการของ</button><button data-t="steps" role="tab">ขั้นติดตั้ง</button><button data-t="shots" role="tab">ภาพสมจริง</button></div>
+<div id="body">
+<div class="pane" id="p-spots"><div id="card" hidden></div><p class="lead">กดชื่อเพื่อเข้าไปดูใกล้ ๆ เรียงตามลำดับการเดินชม</p><button id="tour" class="st" style="display:block;text-align:center;border:1px solid var(--orange);margin-bottom:12px" aria-pressed="false">เดินชมอัตโนมัติ</button><div class="list"></div></div>
+<div class="pane" id="p-bom" hidden><p class="lead">ขนาดวัดจากโมเดลนี้ ใช้ขอราคาร้านได้หลังยืนยันขนาดเต็นท์จริง</p></div>
+<div class="pane" id="p-steps" hidden><p class="lead">วันเตรียมซุ้ม อังคาร 26 ม.ค. 2570</p><div class="steps"></div></div>
+<div class="pane" id="p-shots" hidden><p class="lead">กดภาพเพื่อเปิดขนาดเต็ม คน อาคาร และต้นไม้ในภาพเป็นส่วนประกอบสมมติ</p></div>
+</div>
+</aside>
+<div id="load"><b>ซุ้มวิศวะ–สถาปัตย์</b><span id="loadt">กำลังโหลดภาพ 3 มิติ</span><div id="bar"><div id="fill"></div></div></div>
+<script src="app.js"></script>
+</body>
+</html>
